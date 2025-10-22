@@ -26,7 +26,7 @@ RUN set -eux; \
 		make \
 	; \
 	rm -rf /var/lib/apt/lists/*; \
-	S5CMD_VERSION="2.2.2"; \
+	S5CMD_VERSION="2.3.0"; \
 	dpkgArch="$(dpkg --print-architecture)"; \
 	echo "Building for architecture: $dpkgArch"; \
 	case "${dpkgArch##*-}" in \
